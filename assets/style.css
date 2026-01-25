@@ -1,0 +1,385 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, -system-ui, "Helvetica Neue", Arial, sans-serif;
+    color: #111827;
+    background: #f9fafb;
+    line-height: 1.6;
+}
+
+a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.site-header {
+    background: linear-gradient(135deg, #1d4ed8, #3b82f6);
+    color: #f9fafb;
+    padding: 3rem 0 2.5rem;
+}
+
+.site-header h1 {
+    margin: 0 0 0.5rem;
+    font-size: 2.1rem;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 2rem;
+}
+
+.site-title {
+    flex: 1;
+}
+
+.site-subtitle {
+    margin: 0.25rem 0 0;
+    font-size: 0.95rem;
+    opacity: 0.9;
+}
+
+.site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.site-nav a {
+    color: #DBEAFE;
+    border-radius: 999px;
+    border: 1px solid rgba(239, 246, 255, 0.4);
+    padding: 0.25rem 0.8rem;
+    text-decoration: none;
+}
+
+.site-nav a:hover {
+    background: rgba(15, 23, 42, 0.16);
+}
+
+.site-header p {
+    margin: 0.25rem 0 1rem;
+    font-size: 0.98rem;
+}
+
+.website {
+    color: #1d4ed8;
+}
+
+.profile-meta {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+.profile-meta span+span {
+    margin-left: 1rem;
+}
+
+.profile-links {
+    margin-top: 1rem;
+}
+
+.profile-links a {
+    display: inline-block;
+    margin-right: 0.5rem;
+    margin-bottom: 0.35rem;
+    padding: 0.28rem 0.75rem;
+    border-radius: 999px;
+    border: 1px solid #e5e7eb;
+    font-size: 0.85rem;
+    color: #0368f6;
+    background: #f9fafb;
+}
+
+.profile-links a:hover {
+    background: #eff6ff;
+    border-color: #bfdbfe;
+}
+
+.site-main {
+    margin-top: -1.5rem;
+    padding: 0 0 3rem;
+}
+
+.site-main .container {
+    background: #ffffff;
+    border-radius: 1rem;
+    box-shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+    padding: 2rem 1.8rem 2.2rem;
+}
+
+.layout {
+    display: block;
+}
+
+.sidebar {
+    width: 100%;
+    margin-bottom: 1.75rem;
+}
+
+.sidebar-card {
+    background: #f3f4f6;
+    border-radius: 0.75rem;
+    border: 1px solid #d1d5db;
+    padding: 1.25rem 1.1rem 1.5rem;
+}
+
+.sidebar-grid {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 1.2rem;
+    align-items: flex-start;
+}
+
+.sidebar-left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.sidebar-right {
+    min-width: 0;
+    word-wrap: break-word;
+    overflow-wrap: anywhere;
+}
+
+.avatar {
+    display: block;
+    width: 200px;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 0.5rem;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.18);
+    margin-bottom: 0;
+}
+
+.sidebar-name {
+    font-weight: 600;
+    font-size: 1.05rem;
+    margin-top: 0.6rem;
+}
+
+.sidebar-role {
+    font-size: 0.9rem;
+    color: #4b5563;
+    margin-top: 0.1rem;
+}
+
+.sidebar-section {
+    margin-top: 10px;
+    margin-top: 20px;
+}
+
+.sidebar-section h3 {
+    margin: 0 0 0.35rem;
+    font-size: 0.9rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #4b5563;
+}
+
+.sidebar-section p,
+.sidebar-section ul {
+    margin: 0 0 0.3rem;
+    font-size: 0.9rem;
+}
+
+.sidebar-section ul {
+    padding-left: 1.1rem;
+}
+
+.main-content {
+    flex: 1;
+}
+
+section+section {
+    margin-top: 1.75rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #e5e7eb;
+}
+
+h2 {
+    margin: 0 0 0.75rem;
+    font-size: 1.2rem;
+    color: #111827;
+}
+
+ul {
+    margin: 0.25rem 0 0;
+    padding-left: 1.25rem;
+}
+
+#publications ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+/* 发表论文折叠块 */
+details {
+    border-radius: 0.5rem;
+    border: 1px solid #e5e7eb;
+    padding: 0.6rem 0.9rem 0.7rem;
+    margin-top: 0.5rem;
+    background: #f9fafb;
+}
+
+details[open] {
+    background: #f3f4f6;
+}
+
+details summary {
+    cursor: pointer;
+    font-weight: 600;
+    list-style: none;
+}
+
+details summary::-webkit-details-marker {
+    display: none;
+}
+
+details summary::before {
+    content: "▸";
+    display: inline-block;
+    margin-right: 0.4rem;
+    transition: transform 0.15s ease-out;
+}
+
+details[open] summary::before {
+    transform: rotate(90deg);
+}
+
+.tags {
+    list-style: none;
+    padding-left: 0;
+}
+
+.tags li {
+    display: inline-block;
+    margin: 0 0.5rem 0.5rem 0;
+    padding: 0.25rem 0.65rem;
+    background: #eff6ff;
+    color: #1d4ed8;
+    border-radius: 999px;
+    font-size: 0.8rem;
+}
+
+.pub-item {
+    margin-bottom: 0.9rem;
+    padding-left: 0.6rem;
+    border-left: 3px solid #e5e7eb;
+}
+
+.pub-title {
+    font-weight: 600;
+}
+
+.pub-authors,
+.pub-venue {
+    font-size: 0.9rem;
+    color: #4b5563;
+}
+
+.pub-links {
+    margin-top: 0.15rem;
+    font-size: 0.85em;
+}
+
+.pub-links a {
+    margin-right: 0.35rem;
+}
+
+.author-self {
+    font-weight: 700;
+}
+
+.author-role {
+    display: inline-flex;
+    align-items: center;
+    margin-left: 0.35rem;
+    padding: 0.08rem 0.5rem;
+    border-radius: 999px;
+    border: 1px solid #c7d2fe;
+    background: #eef2ff;
+    color: #4338ca;
+    font-size: 0.68rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+}
+
+.ccf-badge {
+    display: inline-flex;
+    align-items: center;
+    margin-left: 0.4rem;
+    padding: 0.08rem 0.55rem;
+    border-radius: 999px;
+    border: 1px solid #bfdbfe;
+    background: #eff6ff;
+    color: #1d4ed8;
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+}
+
+.distinct {
+    display: inline-flex;
+    align-items: center;
+    margin-left: 0.4rem;
+    padding: 0.08rem 0.55rem;
+    border-radius: 999px;
+    /* border: 1px solid #bfdbfe; */
+    background: #eff6ff;
+    color: #fd1741;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+}
+
+
+
+.site-footer {
+    text-align: center;
+    padding: 1.5rem 1rem 2rem;
+    font-size: 0.8rem;
+    color: #6b7280;
+}
+
+@media (max-width: 640px) {
+    .site-header {
+        padding: 2.5rem 0 2rem;
+    }
+
+    .header-inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .site-main .container {
+        padding: 1.5rem 1.25rem 1.8rem;
+    }
+
+    .sidebar-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar-left {
+        margin-bottom: 1rem;
+    }
+}
