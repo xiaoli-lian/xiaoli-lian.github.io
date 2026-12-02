@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="msvalidate.01" content="C02AC01787A259D039D07F0C7AC5E7DB" />
+    <meta name="google-site-verification" content="gJ0RMT2SSveZiEjrsOXJDHJEaGk7MoWNgZTod4KsbY4" />
+    <meta name="author" content="Xiaoli Lian" />
+    <title>Research — Xiaoli Lian | Requirements Engineering &amp; LLM Code Generation, Beihang University</title>
+    <meta name="description" content="Research of Xiaoli Lian (Beihang University): generative requirements engineering, automated code generation (C/Java/Python/PLC-ST), LLM evaluation and ethics, multi-agent software engineering." />
+    <link rel="canonical" href="https://xiaoli-lian.github.io/research/" />
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Research — Xiaoli Lian" />
+    <meta property="og:description" content="Generative requirements engineering, automated code generation, LLM evaluation, multi-agent software engineering." />
+    <meta property="og:url" content="https://xiaoli-lian.github.io/research/" />
+    <meta property="og:site_name" content="Xiaoli Lian's Homepage" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Research — Xiaoli Lian",
+      "url": "https://xiaoli-lian.github.io/research/",
+      "author": {"@id": "https://xiaoli-lian.github.io/#person"}
+    }
+    </script>
+    <link rel="stylesheet" href="/assets/style.css" />
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="site-title">
+                <p class="site-subtitle"><a href="/">Xiaoli Lian</a> · Research</p>
+            </div>
+            <nav class="site-nav">
+                <a href="/">About</a>
+                <a href="/research/">Research</a>
+                <a href="/publications/">Publications</a>
+                <a href="/#awards">Awards</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="site-main">
+        <div class="container">
+            <nav class="breadcrumb"><a href="/">Home</a> / Research</nav>
+            <h1>Research</h1>
+            <p>My work focuses on making software engineering more intelligent and reliable. The four areas below are interconnected: LLM-generated code raises requirements quality questions; better requirements unlock better code synthesis; multi-agent frameworks coordinate both.</p>
+
+            <section id="requirements">
+                <h2>Generative Requirements Engineering</h2>
+                <p>Requirements documents are the starting point of any software system, yet they are routinely ambiguous, incomplete, or inconsistent. My work applies large language models and knowledge-base techniques to automate requirements elicitation, completion, vagueness detection, and security requirements generation. Key results include <strong>ReqCompletion</strong> (domain-enhanced automatic completion, TCSE Distinguished Paper Award at RE 2024) and <strong>vision-to-specification</strong> pipelines that convert conceptual UI features into formal functional requirements (TOSEM 2025/2026). A recent line of work generates security requirements directly from functional specifications (FSE 2025), grounding LLM output in verification standards.</p>
+                <p>Representative papers: ReqCompletion (RE 2024, Distinguished), Vision to Specification (TOSEM 2025/2026), Security Requirements Generation (FSE 2025), Reqgen (Mathematics 2023), Putting requirements under the microscope (RE 2021), Mining requirements knowledge (RE 2016).</p>
+            </section>
+
+            <section id="codegen">
+                <h2>Automated Code Generation</h2>
+                <p>Generating correct, executable code from natural-language descriptions remains hard at scale. My group works on project-level code generation (FastCoder, ASE 2025; multi-agent collaboration, TOSEM 2026), industrial PLC-ST code synthesis for programmable logic controllers (AutoPLC, ASE 2025), and acceleration of code editing via speculative decoding (EfficientEdit, ASE 2025). A parallel thread examines the limits of current LLMs: <strong>Imperfect Code Generation</strong> (ICSE 2024 Companion) systematically characterises weaknesses, while <strong>Beyond Functional Correctness</strong> (TSE 2026) identifies hallucination patterns in LLM-generated code.</p>
+                <p>Representative papers: FastCoder (ASE 2025), AutoPLC (ASE 2025), EfficientEdit (ASE 2025), Towards Realistic Project-Level Code Generation (TOSEM 2026), Imperfect Code Generation (ICSE 2024), Beyond Functional Correctness (TSE 2026).</p>
+            </section>
+
+            <section id="llm-eval">
+                <h2>LLM Evaluation &amp; Ethics</h2>
+                <p>As LLMs are deployed in security-critical software tasks, evaluating their trustworthiness becomes essential. <strong>SecureReviewer</strong> (ICSE 2026) fine-tunes LLMs for security-aware code review. Work on hallucination detection (TSE 2026) and deep learning-based software engineering surveys (Science China Information Sciences 2025) map the current frontier and open problems. I also serve on the steering and review boards for TOSEM, TSE, and REJ, and as a PC member for RE and EASE, contributing to evaluation standards for the field.</p>
+                <p>Representative papers: SecureReviewer (ICSE 2026), Beyond Functional Correctness (TSE 2026), Deep learning-based software engineering (Science China 2025).</p>
+            </section>
+
+            <section id="multiagent">
+                <h2>Multi-Agent Software Engineering</h2>
+                <p>Complex software tasks require coordinating multiple specialised agents. My work studies both the theory and practice of this coordination. <strong>DRMiner</strong> (ASE 2024, SIGSOFT Distinguished Paper Award) mines design rationale from issue logs using multi-agent analysis. <strong>Revolutionizing newcomers' onboarding</strong> (FSE 2025) uses an AI mentor agent to guide contributors in open-source communities. The systematic review of distributed multi-agent task allocation (TPDS 2026) provides a comprehensive taxonomy and open repository for the research community.</p>
+                <p>Representative papers: DRMiner (ASE 2024, Distinguished), Onboarding AI Mentor (FSE 2025), Distributed Multi-Agent Task Allocation Survey (TPDS 2026), Towards Realistic Project-Level Code Generation via Multi-Agent Collaboration (TOSEM 2026).</p>
+            </section>
+
+            <p><a href="/publications/">See the full publication list →</a></p>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <small>© <span id="year"></span> Xiaoli Lian. Powered by GitHub Pages.</small>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
