@@ -1,39 +1,34 @@
-# 个人学术Profile
+# xiaoli-lian.github.io
 
-## Basic Information
-- **姓名**：
-- **简介**：
-- **邮箱**：
-- **个人网站**：
-- **GitHub**：[你的GitHub用户名](https://github.com/你的GitHub用户名)
+Personal academic homepage of **Xiaoli Lian (连小利)**, Assistant Professor, School of Computer Science and Engineering, Beihang University.
 
-## 教育背景
-- 学校名称，学位，起止时间
-- ...
+**Live site:** https://xiaoli-lian.github.io/
 
-## 研究方向/兴趣
-- 研究方向1
-- 研究方向2
-- ...
+## Site structure
 
-## 代表性项目（GitHub仓库）
-- [项目名称1](https://github.com/你的GitHub用户名/项目1)：简要描述
-- [项目名称2](https://github.com/你的GitHub用户名/项目2)：简要描述
-- ...
+```
+/                       Homepage: bio, research overview, selected publications
+/research/              Research interests (4 areas)
+/publications/          Full publication list (39 papers, 2014–2026)
+assets/                 CSS, profile photo, favicon
+robots.txt
+sitemap.xml             Covers /, /research/, /publications/
+<key>.txt               IndexNow verification key
+scripts/indexnow.sh     Submit sitemap URLs to Bing/IndexNow after each deploy
+```
 
-## 发表论文
-- 论文标题，作者，期刊/会议，年份
-- ...
+## After each update
 
-## 技能标签
-- 技能1
-- 技能2
-- ...
+```bash
+# 1. commit and push to main
+git add -A && git commit -m "Update content" && git push
 
-## 其他链接
-- [Google Scholar](https://scholar.google.com/)
-- [ORCID](https://orcid.org/)
-- ...
+# 2. submit to Bing IndexNow (waits ~30 s for sitemap fetch)
+bash scripts/indexnow.sh
+```
 
----
-> 本Profile模板可根据你的实际情况进行补充和修改。
+## Bing Webmaster Tools checklist
+
+1. Confirm only **one** site entry exists for `https://xiaoli-lian.github.io/` with verification code `C02AC01787A259D039D07F0C7AC5E7DB`
+2. Manually submit `sitemap.xml` via the Sitemaps panel
+3. Use "URL Inspection → Request Indexing" for `/`, `/research/`, `/publications/`
