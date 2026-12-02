@@ -303,6 +303,31 @@ details[open] summary::before {
     margin-right: 0.35rem;
 }
 
+/* 子页面包屑与页头 */
+.breadcrumb {
+    font-size: 0.85rem;
+    color: #6b7280;
+    margin-bottom: 0.5rem;
+}
+
+.breadcrumb a {
+    color: #2563eb;
+}
+
+.pub-year {
+    margin-top: 1.8rem;
+    padding-bottom: 0.3rem;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.site-main h1 {
+    margin-bottom: 0.4rem;
+}
+
+.site-main .container > p {
+    max-width: 70ch;
+}
+
 .author-self {
     font-weight: 700;
 }
